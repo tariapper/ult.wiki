@@ -1,1 +1,8 @@
-placeholder
+### static boolean isValidInput(int input)
+### static boolean searchWon(int s, ArrayList<Integer> won)
+### static int checkWinner(Board[][] TTT)
+### static String findIndexOfSubBoard(int subBoard)
+### static void drawBoard(Board[][] TTT, ArrayList<Integer> x, ArrayList<Integer> o, ArrayList<Integer> t)
+### static void drawIntro()
+### static void drawTutorial1()
+### static void drawTutorial2()
